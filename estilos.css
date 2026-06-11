@@ -1,0 +1,11 @@
+body { background: #fdf6f0; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; font-family: sans-serif; }
+.card { background: white; width: 850px; height: 500px; display: flex; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); overflow: hidden; }
+.texto { padding: 50px; flex: 1; display: flex; flex-direction: column; justify-content: center; }
+h1 { color: #d4a017; margin-bottom: 20px; }
+.firma { font-weight: bold; color: #d4a017; font-size: 1.2rem; margin-top: 10px; }
+.contador { margin-top: 20px; font-weight: bold; color: #5d4037; font-size: 1.1rem; line-height: 1.5; }
+
+.arbol-container { flex: 1; position: relative; background: #fffaf0; }
+.tronco { width: 12px; height: 150px; background: #5d4037; position: absolute; bottom: 80px; left: 50%; transform: translateX(-50%); border-radius: 6px; }
+.flor { width: 20px; height: 20px; background: #ffd700; border-radius: 50%; position: absolute; opacity: 0; animation: florecer 0.8s ease-out forwards; }
+@keyframes florecer { to { opacity: 1; transform: scale(1); } }
